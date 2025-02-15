@@ -18,6 +18,6 @@ This is my first GitHub Wiki foray...
     - **Unlike per-car values** for with **CURRENT** values are saved when switching cars or games,
          - **CURRENT** per-game and global values for changed cars are obtained from **DEFAULT**s.
     - **DEFAULT** values are changed only by **CURRENY->DEFAULT** button and only for the selected (in Red) **PROPERTY**
-- The six user interface buttons ![UP, DOWN, +, -, SWAP ALL, CURRENT->DEFAULT](https://raw.githubusercontent.com/blekenbleu/JSONio/refs/heads/master/Documentation/buttons.png)
+- The six user interface buttons ![UP, DOWN, +, -, SWAP ALL, CURRENT->DEFAULT]  (https://raw.githubusercontent.com/blekenbleu/JSONio/refs/heads/master/Documentation/buttons.png)
    are also available as SimHub Action Targets:  
   ![JSONio Target actions](https://raw.githubusercontent.com/blekenbleu/JSONio/refs/heads/master/Documentation/target.png)
