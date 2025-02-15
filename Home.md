@@ -22,7 +22,8 @@ This is my first GitHub Wiki foray...  (*editor IMO sucks*)
     - **DEFAULT** values are changed only by **CURRENY->DEFAULT** button and only for the selected (in Red) **PROPERTY**
 - Six user interface buttons ![UP, DOWN, +, -, SWAP ALL, CURRENT->DEFAULT](https://raw.githubusercontent.com/blekenbleu/JSONio/refs/heads/master/Documentation/buttons.png)  
    are also available as SimHub Action Targets:  
-  ![JSONio Target actions](https://raw.githubusercontent.com/blekenbleu/JSONio/refs/heads/master/Documentation/target.png)
+  ![JSONio Target actions](https://raw.githubusercontent.com/blekenbleu/JSONio/refs/heads/master/Documentation/target.png)  
+    - this enables controlling JSONio e.g. from a SimHub dashboard or configured button box...  
 
 ### Other information
 - [README](https://github.com/blekenbleu/JSONio/blob/master/README.md)
