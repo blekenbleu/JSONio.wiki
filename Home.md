@@ -3,28 +3,28 @@ This is my first GitHub Wiki foray...  (*editor IMO sucks*)
 - JSONio attempts a generic SimHub property manipulation user interface.
     - JSONio was provoked by [a ShakeIt profile](https://blekenbleu.github.io/pedals/shakeit.htm)
  run amok ([Any Game - JSONioLoadedSlipGrip.siprofile](https://github.com/blekenbleu/SimHub-Profiles))
-     - FWIW, that profile became so problematic that it was replaced by [a plugin](https://github.com/blekenbleu/JSONio/tree/SlipGrip)
+         - FWIW, that profile became so problematic that it was replaced by [a plugin](https://github.com/blekenbleu/JSONio/tree/SlipGrip)
      - Some ShakeIt CUSTOM EFFECTs merely **Export** `Property` values  
        e.g. for other CUSTOM EFFECTs and [**Custom serial devices**](https://blekenbleu.github.io/Arduino/shsds.htm)
-- JSONio basically replaces those ShakeIt CUSTOM EFFECTs which merely **Export** `Property` values,  
+- JSONio basically replaces ShakeIt CUSTOM EFFECTs which merely **Export** `Property` values,  
   while adding a minimalist user interface.
 
 ### Menu
 - The JSONio menu is deliberately as simple (crude) as possible
     - a single list of properties:  first per-car, then per-game, then global
-        - first and second columns are property names and values in **Available properties**
+        - first and second columns are property names and values for SimHub **Available properties**
             - e.g. **Gscale** becomes `JSONio.Gscale` property
         - third column **PREVIOUS** values are those from most recent car before **CURRENT**
             - **SWAP ALL W/PREVIOUS** button for quickly comparing effects of two property value *sets*  
         - fourth column **DEFAULT** values get assigned to *new cars in this game*  
               - except for global properties, default property values are per-game  
-              - after a `.json` file has been generated, *changing* property values in `.ini`  
+              - after a `.json` file is generated, *changing* property values in `.ini`  
                     affects only new games  
               - *adding* or *moving* property names in `.ini`  
                      applies corresponding `.ini` values to all cars and games  
-    - **Unlike per-car values** for with **CURRENT** values are saved when switching cars or games,  
-         - **CURRENT** per-game and global values for changed cars are obtained from **DEFAULT**s.  
-    - **DEFAULT** values are changed only by **CURRENY->DEFAULT** button and only for the selected (in Red) **PROPERTY**
+    - When switching cars or games, **CURRENT** *per-car* values are automagically saved and restored,   
+         - *but* switched-to **CURRENT** per-game and global values are set from **DEFAULT**s.  
+    - **DEFAULT** values are changed *only* by **CURRENT->DEFAULT** button and *only* for the selected (in Red) **PROPERTY**
 
 ### Controls
 - Six user interface buttons ![UP, DOWN, +, -, SWAP ALL, CURRENT->DEFAULT](https://raw.githubusercontent.com/blekenbleu/JSONio/refs/heads/master/Documentation/buttons.png)  
