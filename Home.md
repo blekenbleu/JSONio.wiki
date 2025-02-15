@@ -2,15 +2,15 @@
 This is my first GitHub Wiki foray...  (*editor IMO sucks*)  
 - JSONio is my attempt at a generic SimHub user interface.
     - JSONio was inspired by [a ShakeIt profile](https://github.com/blekenbleu/SimHub-Profiles) run amok ([Any Game - JSONioLoadedSlipGrip.siprofile](https://github.com/blekenbleu/SimHub-Profiles/blob/main/Any%20Game%20-%20JSONioLoadedSlipGrip.siprofile))
-     - Some CUSTOM EFFECTs were employed merely to **Export** `Property` values for other CUSTOM EFFECTs
-       and e.g. **Custom serial devices**
+     - Some CUSTOM EFFECTs were employed merely to **Export** `Property` values  
+       for other CUSTOM EFFECTs and e.g. **Custom serial devices**
 - JSONio basically replaces ShakeIt CUSTOM EFFECTs that merely to **Export** `Property` values
 - The JSONio menu is deliberately as simple (crude) as possible
     - a single list of properties:  first per-car, then per-game, then global
         - first and second columns are property names and values in **Available properties**
             - e.g. **Gscale** becomes `JSONio.Gscale` property
         - third column **PREVIOUS** values are those from most recent car before **CURRENT**
-            - **SWAP ALL W/PREVIOUS** is for quickly comparing effect of two sets of property values
+            - **SWAP ALL W/PREVIOUS** is for quickly comparing effects of two property value *sets*  
         - fourth column **DEFAULT** values get assigned to *new cars in this game*  
               - except for global properties, default property values are per-game  
               - after a `.json` file has been generated, *changing* property values in `.ini`  
