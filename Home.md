@@ -3,5 +3,20 @@ This is my first GitHub Wiki foray...
 - JSONio is my attempt at a generic SimHub user interface.
     - JSONio was inspired by [a ShakeIt profile](https://github.com/blekenbleu/SimHub-Profiles) run amok ([Any Game - JSONioLoadedSlipGrip.siprofile](https://github.com/blekenbleu/SimHub-Profiles/blob/main/Any%20Game%20-%20JSONioLoadedSlipGrip.siprofile))
      - Some CUSTOM EFFECTs were employed merely to **Export** `Property` values for other CUSTOM EFFECTs
-       and e.g. **Custome serial devices**
+       and e.g. **Custom serial devices**
 - JSONio basically replaces ShakeIt CUSTOM EFFECTs that merely to **Export** `Property` values
+- The JSONio menu is deliberately as simple (crude) as possible
+    - a single list of properties:  first per-car, then per-game, then global
+        - first and second columns are property names and values that will appear in **Available properties**
+            - e.g. **Gscale** will become `JSONio.Gscale` property
+        - third column (**PREVIOUS**) is simply values from most recent car before **CURRENT**
+            - **SWAP ALL W/PREVIOUS** is for quickly comparing effect of two sets of property values
+        - fourth column (**DEFAULT**) is the set of values that will be assigned to a new car in this game
+              - except for global properties, default property values are per-game
+              - after a `.json` file has been generated, *changing* property values in `.ini` affects only new games
+              - *adding* or *moving* property names in `.ini` will apply corresponding `.ini` values to all cars and games
+    - **Unlike per-car values** for with **CURRENT** values are saved when switching cars or games,
+         - **CURRENT** per-game and global values for changed cars are obtained from **DEFAULT**s.
+    - **DEFAULT** values are changed only by **CURRENY->DEFAULT** button and only for the selected (in Red) **PROPERTY**
+- The six user interface buttons ![UP, DOWN, +, -, SWAP ALL, CURRENT->DEFAULT](https://raw.githubusercontent.com/blekenbleu/JSONio/refs/heads/master/Documentation/buttons.png) are also available as SimHub Action Targets:  
+  ![JSONio Target actions](https://raw.githubusercontent.com/blekenbleu/JSONio/refs/heads/master/Documentation/target.png)
