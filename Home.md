@@ -10,7 +10,7 @@ This is my first GitHub Wiki foray...  (*editor IMO sucks*)
         - first and second columns are property names and values in **Available properties**
             - e.g. **Gscale** becomes `JSONio.Gscale` property
         - third column **PREVIOUS** values are those from most recent car before **CURRENT**
-            - **SWAP ALL W/PREVIOUS** is for quickly comparing effects of two property value *sets*  
+            - **SWAP ALL W/PREVIOUS** button for quickly comparing effects of two property value *sets*  
         - fourth column **DEFAULT** values get assigned to *new cars in this game*  
               - except for global properties, default property values are per-game  
               - after a `.json` file has been generated, *changing* property values in `.ini`  
