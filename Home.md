@@ -5,6 +5,8 @@ This is my first GitHub Wiki foray...  (*editor IMO sucks*)
      - Some CUSTOM EFFECTs were employed merely to **Export** `Property` values  
        for other CUSTOM EFFECTs and e.g. **Custom serial devices**
 - JSONio basically replaces ShakeIt CUSTOM EFFECTs that merely to **Export** `Property` values
+
+### Menu
 - The JSONio menu is deliberately as simple (crude) as possible
     - a single list of properties:  first per-car, then per-game, then global
         - first and second columns are property names and values in **Available properties**
@@ -21,6 +23,7 @@ This is my first GitHub Wiki foray...  (*editor IMO sucks*)
          - **CURRENT** per-game and global values for changed cars are obtained from **DEFAULT**s.  
     - **DEFAULT** values are changed only by **CURRENY->DEFAULT** button and only for the selected (in Red) **PROPERTY**
 
+### Controls
 - Six user interface buttons ![UP, DOWN, +, -, SWAP ALL, CURRENT->DEFAULT](https://raw.githubusercontent.com/blekenbleu/JSONio/refs/heads/master/Documentation/buttons.png)  
    are also available as SimHub Action Targets:  
   ![JSONio Target actions](https://raw.githubusercontent.com/blekenbleu/JSONio/refs/heads/master/Documentation/target.png)  
