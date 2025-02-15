@@ -23,3 +23,10 @@ This is my first GitHub Wiki foray...
 - Six user interface buttons ![UP, DOWN, +, -, SWAP ALL, CURRENT->DEFAULT](https://raw.githubusercontent.com/blekenbleu/JSONio/refs/heads/master/Documentation/buttons.png)  
    are also available as SimHub Action Targets:  
   ![JSONio Target actions](https://raw.githubusercontent.com/blekenbleu/JSONio/refs/heads/master/Documentation/target.png)
+
+### Other information
+- [README](https://github.com/blekenbleu/JSONio/blob/master/README.md)
+- [JSONio error messages](https://github.com/blekenbleu/JSONio/blob/master/Documentation/error.md)
+- [C# WPF DataGrid References](https://github.com/blekenbleu/JSONio/blob/master/Documentation/index.md)
+- [JSONio `Init()` and `End()`](https://github.com/blekenbleu/JSONio/blob/master/Documentation/init.md)
+
