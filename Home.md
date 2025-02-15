@@ -7,15 +7,16 @@ This is my first GitHub Wiki foray...
 - JSONio basically replaces ShakeIt CUSTOM EFFECTs that merely to **Export** `Property` values
 - The JSONio menu is deliberately as simple (crude) as possible
     - a single list of properties:  first per-car, then per-game, then global
-        - first and second columns are property names and values that will appear in **Available properties**
-            - e.g. **Gscale** will become `JSONio.Gscale` property
-        - third column (**PREVIOUS**) is simply values from most recent car before **CURRENT**
+        - first and second columns are property names and values in **Available properties**
+            - e.g. **Gscale** becomes `JSONio.Gscale` property
+        - third column **PREVIOUS** values are those from most recent car before **CURRENT**
             - **SWAP ALL W/PREVIOUS** is for quickly comparing effect of two sets of property values
-        - fourth column (**DEFAULT**) is the set of values that will be assigned to a new car in this game
-              - except for global properties, default property values are per-game
-              - after a `.json` file has been generated, *changing* property values in `.ini`
-                affects only new games  
-              - *adding* or *moving* property names in `.ini` will apply corresponding `.ini` values to all cars and games  
+        - fourth column **DEFAULT** values get assigned to *new cars in this game*  
+              - except for global properties, default property values are per-game  
+              - after a `.json` file has been generated, *changing* property values in `.ini`  
+                    affects only new games  
+              - *adding* or *moving* property names in `.ini`  
+                     applies corresponding `.ini` values to all cars and games  
     - **Unlike per-car values** for with **CURRENT** values are saved when switching cars or games,  
          - **CURRENT** per-game and global values for changed cars are obtained from **DEFAULT**s.  
     - **DEFAULT** values are changed only by **CURRENY->DEFAULT** button and only for the selected (in Red) **PROPERTY**
