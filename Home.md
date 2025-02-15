@@ -3,7 +3,8 @@ This is my first GitHub Wiki foray...  (*editor IMO sucks*)
 - JSONio attempts a generic SimHub property manipulation user interface.
     - JSONio was provoked by [a ShakeIt profile](https://blekenbleu.github.io/pedals/shakeit.htm)
  run amok ([Any Game - JSONioLoadedSlipGrip.siprofile](https://github.com/blekenbleu/SimHub-Profiles))
-         - FWIW, that profile became so problematic that it was replaced by [a plugin](https://github.com/blekenbleu/JSONio/tree/SlipGrip)
+         - FWIW, that profile became so problematic that it was replaced by
+ [a plugin](https://github.com/blekenbleu/JSONio/tree/SlipGrip?tab=readme-ov-file#simhub-jsonio-plugin-slipgrip-branch)
      - Some ShakeIt CUSTOM EFFECTs merely **Export** `Property` values  
        e.g. for other CUSTOM EFFECTs and [**Custom serial devices**](https://blekenbleu.github.io/Arduino/shsds.htm)
 - JSONio basically replaces ShakeIt CUSTOM EFFECTs which merely **Export** `Property` values,  
